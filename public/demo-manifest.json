@@ -1,0 +1,17 @@
+{
+  "vertical": "nail_salon",
+  "demos": [
+    {
+      "slug": "the-nail-bar-buckhead",
+      "shop_name": "The Nail Bar Buckhead",
+      "short_name": "The Nail Bar",
+      "demo_url": "/demo/the-nail-bar-buckhead"
+    },
+    {
+      "slug": "apex",
+      "shop_name": "Apex Nail Studio",
+      "short_name": "Apex Nails",
+      "demo_url": "/demo/apex"
+    }
+  ]
+}
