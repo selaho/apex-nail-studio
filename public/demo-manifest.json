@@ -2,6 +2,12 @@
   "vertical": "nail_salon",
   "demos": [
     {
+      "slug": "nail-shadow-buckhead",
+      "shop_name": "Nail Shadow Buckhead",
+      "short_name": "Nail Shadow",
+      "demo_url": "/demo/nail-shadow-buckhead"
+    },
+    {
       "slug": "ba-nails",
       "shop_name": "BA Nails",
       "short_name": "BA Nails",
