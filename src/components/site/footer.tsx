@@ -7,12 +7,12 @@ export function Footer() {
   const { shop, partner, footerNote } = useTenant();
 
   return (
-    <footer className="border-t border-white/10 bg-[#0a0a0a] pb-28 pt-12 lg:pb-12">
+    <footer className="border-t border-white/10 bg-[#0a0a0a] pb-28 pt-12 text-white lg:pb-12">
       <div className="mx-auto flex max-w-6xl flex-col gap-8 px-4 sm:px-6 md:flex-row md:items-end md:justify-between">
         <div>
-          <p className="font-display text-3xl text-offwhite">{shop.name}</p>
-          <p className="mt-2 max-w-sm text-sm text-offwhite/50">{footerNote}</p>
-          <div className="mt-4 flex flex-wrap items-center gap-4 text-sm text-offwhite/60">
+          <p className="font-display text-3xl text-white">{shop.name}</p>
+          <p className="mt-2 max-w-sm text-sm text-white/55">{footerNote}</p>
+          <div className="mt-4 flex flex-wrap items-center gap-4 text-sm text-white/65">
             <a
               href={
                 shop.instagram.startsWith("http")
@@ -51,14 +51,14 @@ export function Footer() {
           <p className="text-[10px] uppercase tracking-[0.25em] text-brass">
             Co-branded with
           </p>
-          <p className="mt-1 font-medium text-offwhite">{partner.name}</p>
-          <p className="text-xs text-offwhite/50">{partner.tagline}</p>
+          <p className="mt-1 font-medium text-white">{partner.name}</p>
+          <p className="text-xs text-white/55">{partner.tagline}</p>
           <p className="mt-1 text-xs text-brass/90">
             {partner.url.replace("https://", "")}
           </p>
         </a>
       </div>
-      <p className="mx-auto mt-8 max-w-6xl px-4 text-xs text-offwhite/35 sm:px-6">
+      <p className="mx-auto mt-8 max-w-6xl px-4 text-xs text-white/40 sm:px-6">
         © {new Date().getFullYear()} {shop.name}. {partner.blurb}
       </p>
     </footer>

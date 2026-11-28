@@ -57,13 +57,13 @@ export default async function DemoShopPage({ params }: Props) {
 
   return (
     <TenantProvider tenant={tenant}>
-      <div className="border-b border-white/10 bg-black/40 px-4 py-2 text-center text-xs text-offwhite/55">
+      <div className="border-b border-white/10 bg-black/40 px-4 py-2 text-center text-xs text-white/60">
         COTGI demo ·{" "}
         <a href="/" className="text-brass hover:underline">
           All shops
         </a>
         {" · "}
-        <span className="text-offwhite/80">{tenant.shop.name}</span>
+        <span className="text-white/85">{tenant.shop.name}</span>
       </div>
       <SiteShell />
     </TenantProvider>
