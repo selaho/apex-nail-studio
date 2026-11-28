@@ -1,16 +1,22 @@
 import type { TenantBrand } from "@/lib/tenant-types";
 import { apexTenant } from "@/tenants/apex";
+import { laBelleBuckheadTenant } from "@/tenants/la-belle-buckhead";
 import { theNailBarBuckheadTenant } from "@/tenants/the-nail-bar-buckhead";
 
 export const TENANTS: Record<string, TenantBrand> = {
   apex: apexTenant,
   "the-nail-bar-buckhead": theNailBarBuckheadTenant,
+  "la-belle-buckhead": laBelleBuckheadTenant,
 };
 
 /** Demo salons shown on the hub (lead with live prospect brands). */
-export const DEMO_TENANT_IDS = ["the-nail-bar-buckhead", "apex"] as const;
+export const DEMO_TENANT_IDS = [
+  "la-belle-buckhead",
+  "the-nail-bar-buckhead",
+  "apex",
+] as const;
 
-export const DEFAULT_TENANT_ID = "the-nail-bar-buckhead";
+export const DEFAULT_TENANT_ID = "la-belle-buckhead";
 
 export function resolveTenantId(raw?: string | null): string {
   const id = (raw || DEFAULT_TENANT_ID).trim().toLowerCase();
