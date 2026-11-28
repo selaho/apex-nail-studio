@@ -20,7 +20,7 @@ export const theNailBarBuckheadTenant: TenantBrand = {
   id: "the-nail-bar-buckhead",
   shop: {
     name: "The Nail Bar Buckhead",
-    shortName: "The Nail Bar",
+    shortName: "The Nail Bar Buckhead",
     tagline: "Buckhead’s nail lounge — art, gel & the bar.",
     subtitle:
       "Walk into a bright Peachtree Rd studio for manicures, pedicures, long-nail design, and custom art. Wine-ready lounge energy with VIP appointments and walk-ins welcome.",
