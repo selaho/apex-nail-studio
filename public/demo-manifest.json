@@ -2,6 +2,12 @@
   "vertical": "nail_salon",
   "demos": [
     {
+      "slug": "ba-nails",
+      "shop_name": "BA Nails",
+      "short_name": "BA Nails",
+      "demo_url": "/demo/ba-nails"
+    },
+    {
       "slug": "la-belle-buckhead",
       "shop_name": "La Belle Buckhead Nail Bar",
       "short_name": "La Belle",

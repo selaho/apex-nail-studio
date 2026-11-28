@@ -1,0 +1,400 @@
+import type { TenantBrand } from "@/lib/tenant-types";
+
+const STOREFRONT = "/tenants/ba-nails/storefront.jpg";
+const POLISH = "/tenants/ba-nails/polish-wall.jpg";
+const INTERIOR = "/tenants/ba-nails/interior.jpg";
+const DIP = "/tenants/ba-nails/dip-wall.jpg";
+const ART_PINK = "/tenants/ba-nails/art-pink.jpg";
+const ART_MAGENTA = "/tenants/ba-nails/art-magenta.jpg";
+const ART_LAVENDER = "/tenants/ba-nails/art-lavender.jpg";
+const ART_PEACH = "/tenants/ba-nails/art-peach.jpg";
+const ART_OMBRE = "/tenants/ba-nails/art-ombre.jpg";
+const ART_PERI = "/tenants/ba-nails/art-periwinkle.jpg";
+
+export const baNailsTenant: TenantBrand = {
+  id: "ba-nails",
+  shop: {
+    name: "BA Nails",
+    shortName: "BA Nails",
+    tagline: "Buckhead ATL nails & spa — color, dip & clean gel.",
+    subtitle:
+      "Appointment-friendly Peachtree salon with a full polish wall, SNS dip powders, acrylic, and soft gel art. Walk-ins welcome; booking recommended.",
+    phone: "(404) 233-2202",
+    phoneHref: "tel:+14042332202",
+    smsHref: "sms:+14042332202",
+    email: "banailsbuckhead@gmail.com",
+    address: "3145 Peachtree Rd Ste 161, Atlanta, GA 30305, USA",
+    mapsUrl:
+      "https://www.google.com/maps/dir/?api=1&destination=3145+Peachtree+Rd+Ste+161,+Atlanta,+GA+30305",
+    mapsEmbed:
+      "https://maps.google.com/maps?q=3145+Peachtree+Rd+Ste+161,+Atlanta,+GA+30305&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    rating: 4.6,
+    reviewCount: 72,
+    instagram: "@banailsatl",
+    locationLabel: "Buckhead · Peachtree Rd Ste 161",
+    heroImage: STOREFRONT,
+    heroEyebrow: "3145 Peachtree · Co-branded with COTGI",
+    badges: [
+      "Walk-ins Welcome",
+      "Appointments Preferred",
+      "20+ Years Experience",
+    ],
+  },
+  theme: {
+    // Clean white/grey salon + soft rose accent from their pink gel portfolio
+    charcoal: "#F6F6F7",
+    surface: "#FFFFFF",
+    mutedBarber: "#F0F1F3",
+    brass: "#C4787A",
+    amber: "#A85F62",
+    offwhite: "#1A1A1A",
+  },
+  features: { braiding: false, rentals: true },
+  partner: {
+    name: "COTGI",
+    tagline: "Check. Fix. Grow.",
+    url: "https://www.cotgi.com/",
+    blurb:
+      "BA Nails × COTGI — Peachtree storefront energy, polish-wall gallery, and booking that matches how Buckhead clients already book.",
+  },
+  hours: [
+    { day: "Monday", open: "Closed", close: "Closed" },
+    { day: "Tuesday", open: "10:00 AM", close: "6:00 PM" },
+    { day: "Wednesday", open: "10:00 AM", close: "6:00 PM" },
+    { day: "Thursday", open: "10:00 AM", close: "6:00 PM" },
+    { day: "Friday", open: "10:00 AM", close: "6:00 PM" },
+    { day: "Saturday", open: "10:00 AM", close: "6:00 PM" },
+    { day: "Sunday", open: "12:00 PM", close: "5:00 PM" },
+  ],
+  services: [
+    {
+      id: "classic-mani",
+      title: "Classic Manicure",
+      description: "Shape, cuticle care, light massage, and polish.",
+      duration: 35,
+      price: 28,
+      category: "Manicures",
+    },
+    {
+      id: "gel-mani",
+      title: "Gel Manicure",
+      description: "Long-wear gel color — glossy pinks, pastels, and brights from the wall.",
+      duration: 45,
+      price: 45,
+      category: "Manicures",
+    },
+    {
+      id: "sns-dip",
+      title: "SNS / Dip Powder",
+      description: "Signature dip color from the powder wall — durable and glossy.",
+      duration: 55,
+      price: 55,
+      category: "Extensions",
+    },
+    {
+      id: "acrylic-fs",
+      title: "Acrylic Full Set",
+      description: "Full acrylic set with shape and gel or polish finish.",
+      duration: 90,
+      price: 65,
+      category: "Extensions",
+    },
+    {
+      id: "acrylic-fill",
+      title: "Acrylic Fill",
+      description: "Fill maintenance for acrylic sets.",
+      duration: 60,
+      price: 50,
+      category: "Extensions",
+    },
+    {
+      id: "classic-pedi",
+      title: "Classic Pedicure",
+      description: "Soak, exfoliation, nail care, and polish.",
+      duration: 45,
+      price: 40,
+      category: "Pedicures",
+    },
+    {
+      id: "spa-pedi",
+      title: "Spa Pedicure",
+      description: "Extended massage and luxury finish in the pedi chairs.",
+      duration: 60,
+      price: 55,
+      category: "Pedicures",
+    },
+    {
+      id: "gel-pedi",
+      title: "Gel Pedicure",
+      description: "Spa pedicure upgraded with long-wear gel.",
+      duration: 60,
+      price: 58,
+      category: "Pedicures",
+    },
+    {
+      id: "addon-art",
+      title: "Nail Art (per nail)",
+      description: "Hand-painted florals, glitter accents, or custom motifs.",
+      duration: 10,
+      price: 8,
+      category: "Add-ons",
+      isAddon: true,
+    },
+    {
+      id: "addon-chrome",
+      title: "Chrome / Glitter",
+      description: "Mirror chrome or dense glitter overlay.",
+      duration: 15,
+      price: 15,
+      category: "Add-ons",
+      isAddon: true,
+    },
+    {
+      id: "addon-french",
+      title: "French Tips",
+      description: "Classic or soft ombré French finish.",
+      duration: 15,
+      price: 12,
+      category: "Add-ons",
+      isAddon: true,
+    },
+    {
+      id: "addon-repair",
+      title: "Nail Repair",
+      description: "Single nail repair or reinforcement.",
+      duration: 15,
+      price: 10,
+      category: "Add-ons",
+      isAddon: true,
+    },
+    {
+      id: "addon-removal",
+      title: "Gel / Dip Removal",
+      description: "Safe soak-off before a fresh set.",
+      duration: 20,
+      price: 15,
+      category: "Add-ons",
+      isAddon: true,
+    },
+    {
+      id: "addon-length",
+      title: "Extra Length",
+      description: "Additional length on acrylic or dip.",
+      duration: 15,
+      price: 10,
+      category: "Add-ons",
+      isAddon: true,
+    },
+  ],
+  serviceCategories: ["Manicures", "Pedicures", "Extensions", "Add-ons"],
+  braidingHighlights: [
+    {
+      title: "Buckhead ATL polish wall",
+      copy: "Floor-to-ceiling OPI, Essie, and SNS — the color library clients already know from the storefront.",
+    },
+    {
+      title: "Soft gel & dip specialists",
+      copy: "From bubblegum pink to periwinkle glitter — clean sets that photograph like the Instagram wall.",
+    },
+    {
+      title: "Book ahead on Peachtree",
+      copy: "Appointments preferred with walk-ins welcome — online booking that cuts the phone tag.",
+    },
+  ],
+  barbers: [
+    {
+      id: "amy",
+      name: "Amy",
+      title: "Lead Nail Technician",
+      years: 12,
+      bio: "Gel, dip, and soft floral art — the tech regulars request for Peachtree appointments.",
+      photo:
+        "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80",
+      portfolio: [ART_PINK, ART_PEACH, ART_PERI],
+    },
+    {
+      id: "tina",
+      name: "Tina",
+      title: "Nail Artist · Acrylic & Dip",
+      years: 9,
+      bio: "Acrylic structure and SNS color matching from the powder wall.",
+      photo:
+        "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=800&q=80",
+      portfolio: [ART_MAGENTA, ART_LAVENDER, DIP],
+    },
+    {
+      id: "lee",
+      name: "Lee",
+      title: "Nail Technician · Gel & Pedi",
+      years: 7,
+      bio: "Clean gel manis and spa pedicures in the mirrored suite.",
+      photo:
+        "https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=800&q=80",
+      portfolio: [ART_OMBRE, ART_LAVENDER, INTERIOR],
+    },
+  ],
+  gallery: [
+    {
+      id: "g1",
+      src: STOREFRONT,
+      alt: "BA Nails & Spa storefront on Peachtree Rd",
+      tag: "Salon",
+    },
+    {
+      id: "g2",
+      src: POLISH,
+      alt: "Buckhead ATL Nails & Spa polish wall",
+      tag: "Salon",
+    },
+    {
+      id: "g3",
+      src: DIP,
+      alt: "SNS dip powder color wall",
+      tag: "Salon",
+    },
+    {
+      id: "g4",
+      src: INTERIOR,
+      alt: "BA Nails salon floor and polish displays",
+      tag: "Salon",
+    },
+    {
+      id: "g5",
+      src: ART_PINK,
+      alt: "Bubblegum pink gel manicure",
+      tag: "Gel",
+      artist: "Amy",
+      priceFrom: 45,
+    },
+    {
+      id: "g6",
+      src: ART_MAGENTA,
+      alt: "Magenta shimmer almond set",
+      tag: "Gel",
+      artist: "Tina",
+      priceFrom: 45,
+    },
+    {
+      id: "g7",
+      src: ART_PEACH,
+      alt: "Peach gel with white floral art",
+      tag: "Nail Art",
+      artist: "Amy",
+      priceFrom: 8,
+    },
+    {
+      id: "g8",
+      src: ART_PERI,
+      alt: "Periwinkle and glitter accent set",
+      tag: "Nail Art",
+      artist: "Tina",
+      priceFrom: 15,
+    },
+    {
+      id: "g9",
+      src: ART_OMBRE,
+      alt: "Soft pink ombré French manicure",
+      tag: "Gel",
+      artist: "Lee",
+      priceFrom: 45,
+    },
+    {
+      id: "g10",
+      src: ART_LAVENDER,
+      alt: "Milky lavender pearlescent set",
+      tag: "Gel",
+      artist: "Lee",
+      priceFrom: 45,
+    },
+  ],
+  reviews: [
+    {
+      id: "r1",
+      name: "Natalie R.",
+      rating: 5,
+      text: "Love the polish wall — every shade you can imagine. Gel lasted a full two weeks and the shop is spotless.",
+      source: "Google",
+    },
+    {
+      id: "r2",
+      name: "Chris D.",
+      rating: 5,
+      text: "Dip powder matched my inspo perfectly. Easy Peachtree parking vibe and friendly techs.",
+      source: "Yelp",
+    },
+    {
+      id: "r3",
+      name: "Samira H.",
+      rating: 5,
+      text: "Been coming for years. Online booking would make Tuesday appointments even easier.",
+      source: "Google",
+    },
+  ],
+  timeSlots: [
+    "10:00 AM", "10:30 AM", "11:00 AM", "11:30 AM",
+    "12:00 PM", "12:30 PM", "1:00 PM", "1:30 PM", "2:00 PM", "2:30 PM",
+    "3:00 PM", "3:30 PM", "4:00 PM", "4:30 PM", "5:00 PM", "5:30 PM",
+  ],
+  rentalTiers: [
+    {
+      id: "flex",
+      name: "Daily / Flex Station",
+      blurb: "Part-time days on the Peachtree floor.",
+      prices: { daily: 75, weekly: 300, monthly: 1100 },
+      amenities: ["Nail station", "Shared sterilization", "Client Wi-Fi"],
+    },
+    {
+      id: "standard",
+      name: "Standard Weekly Station",
+      blurb: "Named station with booking profile on BA Nails.",
+      prices: { daily: 65, weekly: 280, monthly: 1000 },
+      amenities: ["Dedicated station", "Online booking listing", "Drawer storage"],
+      badge: "Most popular",
+    },
+    {
+      id: "prime",
+      name: "Prime Polish-Wall Station",
+      blurb: "High-visibility station near the color wall.",
+      prices: { daily: 90, weekly: 350, monthly: 1300 },
+      amenities: ["Polish-wall sightline", "Featured booking", "Display shelf"],
+      badge: "High traffic",
+    },
+  ],
+  openChairs: [
+    {
+      id: "s1",
+      name: "Station 2",
+      location: "Manicure Row",
+      status: "Available Now",
+      amenities: ["Full nail station", "Task light"],
+      preferredTier: "standard",
+      note: "$280/week · Open for independent artists.",
+    },
+    {
+      id: "s2",
+      name: "Flex Desk",
+      location: "Mid floor",
+      status: "Part-Time / Daily",
+      amenities: ["Day-rate flexible"],
+      preferredTier: "flex",
+      note: "Weekend coverage and trial days welcome.",
+    },
+    {
+      id: "s3",
+      name: "Front Waitlist",
+      location: "Near polish wall",
+      status: "Waitlist",
+      amenities: ["Prime guest flow"],
+      preferredTier: "prime",
+      note: "Join the waitlist for the next front-station opening.",
+    },
+  ],
+  meta: {
+    title:
+      "BA Nails | Buckhead ATL Nails & Spa · 3145 Peachtree Rd Ste 161",
+    description:
+      "BA Nails at 3145 Peachtree Rd Ste 161 — gel, SNS dip, acrylic, and spa pedicures in Buckhead, Atlanta. Appointments preferred; walk-ins welcome.",
+  },
+  footerNote:
+    "Co-branded COTGI demo for BA Nails — real Peachtree storefront photos, polish-wall gallery, and Buckhead hours.",
+};
