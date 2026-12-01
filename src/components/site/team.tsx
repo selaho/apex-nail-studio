@@ -3,10 +3,13 @@
 import { useState } from "react";
 import { useTenant } from "@/components/tenant/tenant-context";
 import { useBooking } from "@/components/booking/booking-context";
+import { bookViaLabel } from "@/lib/booking-providers";
 
 export function Team() {
-  const { barbers } = useTenant();
+  const tenant = useTenant();
+  const { barbers } = tenant;
   const { openBooking } = useBooking();
+  const bookCta = bookViaLabel(tenant);
   const [activePortfolio, setActivePortfolio] = useState<Record<string, number>>(
     {}
   );
@@ -97,7 +100,7 @@ export function Team() {
                     onClick={() => openBooking({ barber })}
                     className="w-full rounded-full bg-brass py-2.5 text-sm font-medium text-charcoal transition hover:bg-amber"
                   >
-                    Book with {barber.name.split(" ")[0]}
+                    {bookCta}
                   </button>
                 </div>
               </article>

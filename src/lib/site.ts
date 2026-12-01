@@ -6,4 +6,4 @@ export const SITE_URL =
 export const SITE_NAME = "COTGI Nail Salon Demos";
 
 export const SITE_DESCRIPTION =
-  "Co-branded turnkey nail salon platforms for COTGI local outreach — gallery-first booking demos with station rentals for independent nail artists.";
+  "Official shop websites for Google and Maps — keep Booksy, Square, or theCut. COTGI builds it, keeps it live, and you never log in.";

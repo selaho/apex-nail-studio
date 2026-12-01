@@ -46,8 +46,8 @@ export function Services() {
             Manicures, pedicures &amp; art that stacks
           </h2>
           <p className="mt-3 text-offwhite/60">
-            Start with a base service, then add art, chrome, or French tips in
-            booking — clear pricing, no awkward chair-side surprises.
+            Pick a service, then book in Square / Booksy / theCut — the tools
+            this shop already uses.
           </p>
         </div>
 
@@ -75,7 +75,7 @@ export function Services() {
                     onClick={() => openBooking({ service })}
                     className="rounded-full bg-brass px-4 py-2 text-sm font-medium text-white transition hover:bg-amber"
                   >
-                    Book
+                    Book via Square
                   </button>
                 </div>
               </article>
@@ -130,7 +130,7 @@ export function Services() {
                 onClick={() => openBooking({ service })}
                 className="mt-5 w-full rounded-full border border-brass/40 py-2.5 text-sm font-medium text-brass transition group-hover:bg-brass group-hover:text-white"
               >
-                Book Service
+                Book via Square
               </button>
             </article>
           ))}
@@ -149,8 +149,8 @@ export function Services() {
                 Stack art, chrome &amp; extras
               </h3>
               <p className="mt-2 max-w-2xl text-sm text-offwhite/60">
-                Nail salons thrive on add-ons. These appear as checkboxes in the
-                booking flow after you pick a base service.
+                Nail salons thrive on add-ons. Clients select these when booking
+                through Square / Booksy / theCut.
               </p>
             </div>
           </div>
