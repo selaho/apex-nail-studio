@@ -36,14 +36,15 @@ export function Rentals() {
         <div className="mb-10 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">
             <p className="text-xs uppercase tracking-[0.3em] text-brass">
-              B2B · Independent nail artists
+              Phase 2 · after the shop site is live
             </p>
             <h2 className="mt-2 font-display text-4xl text-offwhite sm:text-5xl">
               Join Apex Nail Studio as an Independent Artist
             </h2>
             <p className="mt-3 text-offwhite/60">
-              Rent a nail station, keep your clients, and get listed on the same
-              booking platform — Tier 4/5 hybrid ready for outreach demos.
+              Station rentals are a Tier 4/5 add-on after trust — not the Maps Page
+              speech. Artists keep their booker; this section is sample capacity
+              marketing for multi-chair shops.
             </p>
             <p className="mt-2 text-xs text-offwhite/40">
               Sample rental benchmarks for the COTGI demo — not a live lease.
