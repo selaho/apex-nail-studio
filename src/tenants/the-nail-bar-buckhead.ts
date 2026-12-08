@@ -39,7 +39,7 @@ export const theNailBarBuckheadTenant: TenantBrand = {
     facebook: "https://www.facebook.com/TheNailBarBuckhead",
     locationLabel: "Buckhead · Peachtree Rd",
     heroImage: HERO,
-    heroEyebrow: "3222 Peachtree · Co-branded with COTGI",
+    heroEyebrow: "3222 Peachtree",
     badges: [
       "Walk-ins Welcome",
       "VIP Appointments Available",
@@ -58,7 +58,7 @@ export const theNailBarBuckheadTenant: TenantBrand = {
   features: { braiding: false, rentals: true },
   partner: {
     name: "COTGI",
-    tagline: "Check. Fix. Grow.",
+    tagline: "www.cotgi.com/",
     url: "https://www.cotgi.com/",
     blurb:
       "The Nail Bar Buckhead × COTGI — gallery-first booking, add-on upsells, and a digital presence that matches the Peachtree lounge.",
@@ -393,5 +393,5 @@ export const theNailBarBuckheadTenant: TenantBrand = {
       "The Nail Bar Buckhead at 3222 Peachtree Rd NE — manicures, pedicures, long nails, and custom nail art with online booking. Walk-ins welcome in Buckhead, Atlanta.",
   },
   footerNote:
-    "Co-branded COTGI demo for The Nail Bar Buckhead — real studio photos, Buckhead hours, and a booking flow built for nail art + add-ons.",
+    "COTGI demo for The Nail Bar Buckhead — real studio photos, Buckhead hours, and a booking flow built for nail art + add-ons.",
 };

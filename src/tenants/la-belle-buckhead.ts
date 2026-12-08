@@ -32,7 +32,7 @@ export const laBelleBuckheadTenant: TenantBrand = {
     instagram: "@labellebuckheadnailbar",
     locationLabel: "Buckhead Village · Suite 210",
     heroImage: HERO,
-    heroEyebrow: "3535 Peachtree · Co-branded with COTGI",
+    heroEyebrow: "3535 Peachtree",
     badges: ["Now Open", "Walk-ins Welcome", "Custom Nail Art"],
   },
   theme: {
@@ -47,7 +47,7 @@ export const laBelleBuckheadTenant: TenantBrand = {
   features: { braiding: false, rentals: true },
   partner: {
     name: "COTGI",
-    tagline: "Check. Fix. Grow.",
+    tagline: "www.cotgi.com/",
     url: "https://www.cotgi.com/",
     blurb:
       "La Belle Buckhead Nail Bar × COTGI — real menu pricing, mural-forward gallery, and booking built for spa tiers + Gel-X.",
@@ -474,5 +474,5 @@ export const laBelleBuckheadTenant: TenantBrand = {
       "La Belle Buckhead Nail Bar at 3535 Peachtree Rd NE Suite 210 — spa manicures, VIP pedicures, acrylic, SNS, and Gel-X. Now open in Buckhead, Atlanta.",
   },
   footerNote:
-    "Co-branded COTGI demo for La Belle Buckhead Nail Bar — real menu, studio photos, and Buckhead Village hours.",
+    "COTGI demo for La Belle Buckhead Nail Bar — real menu, studio photos, and Buckhead Village hours.",
 };

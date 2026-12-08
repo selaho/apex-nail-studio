@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: SITE_NAME,
     description:
-      "Co-branded turnkey nail salon demos for COTGI local outreach.",
+      "Turnkey nail salon demos for COTGI local outreach.",
     images: ["/twitter-image"],
   },
   robots: {

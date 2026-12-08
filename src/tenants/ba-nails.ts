@@ -33,7 +33,7 @@ export const baNailsTenant: TenantBrand = {
     instagram: "@banailsatl",
     locationLabel: "Buckhead · Peachtree Rd Ste 161",
     heroImage: STOREFRONT,
-    heroEyebrow: "3145 Peachtree · Co-branded with COTGI",
+    heroEyebrow: "3145 Peachtree",
     badges: [
       "Walk-ins Welcome",
       "Appointments Preferred",
@@ -52,7 +52,7 @@ export const baNailsTenant: TenantBrand = {
   features: { braiding: false, rentals: true },
   partner: {
     name: "COTGI",
-    tagline: "Check. Fix. Grow.",
+    tagline: "www.cotgi.com/",
     url: "https://www.cotgi.com/",
     blurb:
       "BA Nails × COTGI — Peachtree storefront energy, polish-wall gallery, and booking that matches how Buckhead clients already book.",
@@ -396,5 +396,5 @@ export const baNailsTenant: TenantBrand = {
       "BA Nails at 3145 Peachtree Rd Ste 161 — gel, SNS dip, acrylic, and spa pedicures in Buckhead, Atlanta. Appointments preferred; walk-ins welcome.",
   },
   footerNote:
-    "Co-branded COTGI demo for BA Nails — real Peachtree storefront photos, polish-wall gallery, and Buckhead hours.",
+    "COTGI demo for BA Nails — real Peachtree storefront photos, polish-wall gallery, and Buckhead hours.",
 };

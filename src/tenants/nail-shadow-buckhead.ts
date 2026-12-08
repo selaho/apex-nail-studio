@@ -37,7 +37,7 @@ export const nailShadowBuckheadTenant: TenantBrand = {
     instagram: "@nailshadow",
     locationLabel: "Peachtree Battle · Suite B3",
     heroImage: HERO,
-    heroEyebrow: "2391 Peachtree · Co-branded with COTGI",
+    heroEyebrow: "2391 Peachtree",
     badges: [
       "Serving Atlanta Since 1990",
       "Hand-Painted Nail Art",
@@ -56,7 +56,7 @@ export const nailShadowBuckheadTenant: TenantBrand = {
   features: { braiding: false, rentals: true },
   partner: {
     name: "COTGI",
-    tagline: "Check. Fix. Grow.",
+    tagline: "www.cotgi.com/",
     url: "https://www.cotgi.com/",
     blurb:
       "Nail Shadow Buckhead × COTGI — gallery-first booking for a Peachtree Battle salon known for art, spa pedis, and 30+ years in Atlanta.",
@@ -423,5 +423,5 @@ export const nailShadowBuckheadTenant: TenantBrand = {
       "Nail Shadow Buckhead at 2391 Peachtree Rd Suite B3 — gel, acrylic, SNS, Gel-X, spa pedicures, and hand-painted nail art. Serving Atlanta since 1990.",
   },
   footerNote:
-    "Co-branded COTGI demo for Nail Shadow Buckhead — real salon photos, menu pricing, and Peachtree Battle hours.",
+    "COTGI demo for Nail Shadow Buckhead — real salon photos, menu pricing, and Peachtree Battle hours.",
 };
